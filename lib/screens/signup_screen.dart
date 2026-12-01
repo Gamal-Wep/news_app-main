@@ -12,7 +12,7 @@ class SignupScreen extends StatelessWidget {
   final TextEditingController phone = TextEditingController();
   final TextEditingController password = TextEditingController();
   final GlobalKey<FormState> formKey = GlobalKey<FormState>();
-
+  //jn
   @override
   Widget build(BuildContext context) {
     final providerObject = context.read<AuthProvider>();
